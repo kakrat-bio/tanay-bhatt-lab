@@ -2,7 +2,7 @@
 
 **Read this whole file before changing anything in this repository.** It is the single source of truth for what the site says, how it says it, and what is still pending. It is written so that any person or AI assistant can pick up the work without prior context.
 
-Last updated: 18 November 2026.
+Last updated: 30 November 2026.
 
 ---
 
@@ -68,7 +68,8 @@ Last updated: 18 November 2026.
 | `about.html` | How the group works, affiliations, competing-interests statement |
 | `styles.css` | All styling (single file) |
 | `script.js` | Mobile menu and footer year only |
-| `functions/_middleware.js` | Cloudflare Pages Function: 301 redirect from `tanaybhattlab.pages.dev` and `www` to `bhattresearch.org` |
+| `functions/_middleware.js` | Cloudflare Pages Function: 301 redirect from `tanaybhattlab.pages.dev` and `www` to `bhattresearch.org`; serves the 404 page for repository-only files (`*.md`, `functions/`) |
+| `404.html` | Page-not-found page (noindex, root-relative paths). Cloudflare Pages serves it with a 404 status for any unknown address |
 | `assets/people/*.webp` | Portraits (headshot crops preferred) |
 | `assets/skin-host-defense.webp` | Hero artwork |
 | `assets/og-image.jpg` | 1200×630 social preview image used by every page |
@@ -167,6 +168,11 @@ and the virtual-group paragraph ("Bhatt Research Lab is a virtual research group
 ---
 
 ## 6. Change log
+
+**30 November 2026**
+
+- Added `404.html`. Unknown addresses previously returned the home page with a 200 status, which Google treated as duplicate copies of the home page.
+- `README.md`, `SITE_GUIDE.md` and `functions/` are no longer publicly served.
 
 **18 November 2026**
 
