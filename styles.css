@@ -270,7 +270,7 @@ img{max-width:100%;height:auto}
 .research-detail p.theme-papers{font-size:14px;margin-top:4px}
 .nowrap{white-space:nowrap}
 
-/* CV page */
+/* Tanay Bhatt profile page (tanay-bhatt.html) */
 .cv-list{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
 .cv-entry{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
 .cv-years{font-size:12px;letter-spacing:.08em;color:var(--rust);padding-top:5px}
