@@ -2,7 +2,7 @@
 
 **Read this whole file before changing anything in this repository.** It is the single source of truth for what the site says, how it says it, and what is still pending. It is written so that any person or AI assistant can pick up the work without prior context.
 
-Last updated: 30 November 2026.
+Last updated: 30 November 2026 (profile page).
 
 ---
 
@@ -19,7 +19,7 @@ Last updated: 30 November 2026.
 ## 2. Rules that must not be broken
 
 1. **Science first.** Describe questions, systems, methods and published findings. Do not describe business structure, revenue, services, profit/non-profit status or who paid for what.
-2. **Owner-approved exception (8 October 2026):** The interactive `research-connections.html` page may show KoshKey as a clearly labelled translational programme, with its public science link and the About affiliations/disclosures link. It may use labelled question, tool and translational-direction lists. Other pages retain the following rule. **KoshKey appears only in the People and About sections, linked to koshkey.com:** Tanay's People card ("KoshKey — Co-founder") and the About page affiliations list plus its one-line competing-interests statement. Nowhere else. Do not add sentences such as "includes R&D involving KoshKey".
+2. **Owner-approved exceptions.** (a) 30 November 2026: the profile page `tanay-bhatt.html` lists "Co-founder, KoshKey Sciences Pvt Ltd" under Positions with one line on the antisense oligonucleotide work, and the BIRAC BIG and Karnataka ELEVATE grants under Awards. (b) 8 October 2026: The interactive `research-connections.html` page may show KoshKey as a clearly labelled translational programme, with its public science link and the About affiliations/disclosures link. It may use labelled question, tool and translational-direction lists. Other pages retain the following rule. **KoshKey appears only in the People and About sections, linked to koshkey.com:** Tanay's People card ("KoshKey — Co-founder") and the About page affiliations list plus its one-line competing-interests statement. Nowhere else. Do not add sentences such as "includes R&D involving KoshKey".
 3. **Tanay's title for KoshKey is "Co-founder" only.** Not "Director", not "Co-founder and Director".
 4. **No client or sponsor information, ever.** No client or sponsor names, purchase-order numbers, product or active names, doses, formulations, results, figures or timelines from commissioned work. Before publishing any sentence about Theme 04 (or any sponsored work), apply this test: *would the sponsor recognise their project from this sentence?* If yes, generalise it further or delete it.
 5. **No unpublished results.** Only published papers and posted preprints may be described as findings. Manuscripts in preparation may be listed by topic only, and only with the owner's approval.
@@ -51,6 +51,7 @@ Last updated: 30 November 2026.
 - No emoji, no exclamation marks, no marketing adjectives ("cutting-edge", "world-class").
 - **Link arrows:** use **↗** only on links that leave the site (any `href` starting with `https://`: LinkedIn, ORCID, GitHub, DOI, bioRxiv, institution pages). Use **→** on links within the site (site pages, `#section` anchors, and in-page jumps on the research map). "Back to top ↑" keeps its upward arrow. Inline institution links in prose carry no arrow.
 - **Internal links use clean root-relative URLs** (`/`, `/people`, `/research#virology`), never `people.html` or `index.html`. Cloudflare Pages redirects `.html` addresses to the clean ones, and Google Search Console reports linked redirects as "Page with redirect". The sitemap and canonical tags use the same clean URLs.
+- **Institution links** use `class="institution-link"`: blue, no underline, underlined on hover. Link only to an official page that has been opened and checked; leave the name unlinked rather than use a broken or doubtful link. BIS links use the English site `https://www.bis.gov.in/?lang=en`.
 - **Contact email:** always written in plain text as `tanay (at) bhattresearch (dot) org` (footer and People card) and `tanaynb (at) ncbs (dot) res (dot) in` (People card only). The Gmail address is no longer published, never as a `mailto:` link or in the `name@domain` form, to reduce harvesting by spam bots.
 
 ---
@@ -66,6 +67,7 @@ Last updated: 30 November 2026.
 | `people.html` | Group lead card, then Project associates, Collaborating researchers, Dissertation students, Alumni |
 | `publications.html` | Complete publication list, newest first |
 | `about.html` | How the group works, affiliations, competing-interests statement |
+| `tanay-bhatt.html` | Tanay Bhatt's profile page (introduction, positions and standards work, education, publications, patent applications, awards, teaching and outreach). Built from his CV (Feb 2026); in the navigation as "Tanay Bhatt" and linked from his People card as "Full profile →". Never call it a CV on the site |
 | `styles.css` | All styling (single file) |
 | `script.js` | Mobile menu and footer year only |
 | `functions/_middleware.js` | Cloudflare Pages Function: 301 redirect from `tanaybhattlab.pages.dev` and `www` to `bhattresearch.org`; serves the 404 page for repository-only files (`*.md`, `functions/`) |
@@ -149,17 +151,18 @@ Theme 04 must stay at the level of questions, model systems and methods (primary
 
 Profile links below his summary use the shared `.profile-links` list: LinkedIn `https://www.linkedin.com/in/tanay-bhatt/` and ORCID `https://orcid.org/0000-0001-9961-8051`. The public ORCID record identifies Tanay Bhatt and links to this LinkedIn profile (verified 8 October 2026).
 
-People card, right column (`.role-list`), exactly three items:
+People card, right column (`.role-list`), exactly four items:
 
 1. **Indigenisation of Diagnostics (InDx) Program** — National Centre for Biological Sciences (NCBS) and Centre for Cellular and Molecular Platforms (C-CAMP)
-2. **Colin Jamora Lab** — Shiv Nadar Institution of Eminence
-3. **KoshKey** — Co-founder
+2. **Bureau of Indian Standards (BIS)** — Convener, Working Group on Testing and Characterisation of Viral Reference Materials (MHD 20/P3) (since November 2026)
+3. **Colin Jamora Lab** — Shiv Nadar Institution of Eminence
+4. **KoshKey** — Co-founder
 
 Eyebrow above his name: **GROUP LEAD**. Do not add institutional job titles unless the owner provides them in writing.
 
 ### 5.4 About page — affiliations block
 
-Three items (InDx Program; Colin Jamora Lab; KoshKey — "Tanay Bhatt is a co-founder of KoshKey."), followed by:
+Four items (InDx Program; Bureau of Indian Standards (BIS); Colin Jamora Lab; KoshKey — "Tanay Bhatt is a co-founder of KoshKey."), followed by:
 
 > **Competing interests.** Funding sources and author affiliations for each study, including any involvement of KoshKey, are declared in the corresponding publication.
 
@@ -171,6 +174,9 @@ and the virtual-group paragraph ("Bhatt Research Lab is a virtual research group
 
 **30 November 2026**
 
+- Added the profile page `tanay-bhatt.html` from Tanay's CV, omitting phone, personal email, referees, business and sponsor details. Added "Tanay Bhatt" to the navigation on every page and a "Full profile →" link on his People card.
+- Added the BIS convenership (since November 2026) to the People card, the About affiliations and Research Theme 05.
+- Institution links are no longer underlined (underline on hover). Every institution on the profile page is linked where a working official page was verified.
 - Added `404.html`. Unknown addresses previously returned the home page with a 200 status, which Google treated as duplicate copies of the home page.
 - `README.md`, `SITE_GUIDE.md` and `functions/` are no longer publicly served.
 
