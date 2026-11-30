@@ -262,8 +262,8 @@ img{max-width:100%;height:auto}
 
 .pi-photo{display:block;width:240px;max-width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:3px;margin-bottom:24px}
 
-.institution-link{color:#254d70;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-.institution-link:hover{color:var(--rust)}
+.institution-link{color:#254d70;text-decoration:none}
+.institution-link:hover,.institution-link:focus-visible{color:var(--rust);text-decoration:underline;text-underline-offset:3px}
 .theme-papers{font-size:13px;color:var(--muted);margin-top:18px}
 .theme-papers a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .research-detail p:not(.eyebrow)+p{margin-top:16px}
