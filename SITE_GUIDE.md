@@ -176,6 +176,7 @@ and the virtual-group paragraph ("Bhatt Research Lab is a virtual research group
 
 - Added the profile page `tanay-bhatt.html` from Tanay's CV, omitting phone, personal email, referees, business and sponsor details. Added "Tanay Bhatt" to the navigation on every page and a "Full profile →" link on his People card.
 - Added the BIS convenership (since November 2026) to the People card, the About affiliations and Research Theme 05.
+- Profile page spacing widened (years column 190px, 48px gap; stacked below 1100px). Tanay's People-card photo links to his profile page. InDx links point to https://www.ccamp.res.in/indx-indigenous-diagnostics-services.
 - Institution links are no longer underlined (underline on hover). Every institution on the profile page is linked where a working official page was verified.
 - Added `404.html`. Unknown addresses previously returned the home page with a 200 status, which Google treated as duplicate copies of the home page.
 - `README.md`, `SITE_GUIDE.md` and `functions/` are no longer publicly served.
