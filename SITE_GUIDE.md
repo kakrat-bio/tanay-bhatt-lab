@@ -120,6 +120,7 @@ Anchors are fixed; the home page cards link to them.
 | 03 | `#virology` | Virology and host–pathogen interactions | Frontiers in Immunology 2023; bioRxiv 2025 (preprint) |
 | 04 | `#cellular-health` | Cellular health and circadian skin biology | none yet |
 | 05 | `#reference-standards` | Biological reference materials and measurement | none yet (manuscript in preparation) |
+| 06 | `#rna-therapeutics` | RNA-targeting therapeutics | none (written at mechanism and method level only) |
 
 Scientific facts the theme text relies on (verified against the papers):
 
@@ -172,7 +173,12 @@ and the virtual-group paragraph ("Bhatt Research Lab is a virtual research group
 
 ## 6. Change log
 
-**30 November 2026**
+**2 December 2026**
+
+- Added Research Theme 06, "RNA-targeting therapeutics" (`#rna-therapeutics`), with a sixth card on the home page and the theme added to the Research meta, Open Graph and JSON-LD descriptions.
+- The theme is written at the level of mechanisms, model systems and methods, in the manner of Theme 04. It carries no "Key papers" line: the published antisense and fibrosis work it draws on belongs to other authors, and rules 5 and 6 do not allow it to be listed as the group's own. Systemic sclerosis and epidermolysis bullosa appear as stated directions ("we are extending this approach towards"), not as findings.
+- No mechanism assessment scores, candidate counts, sequence numbers, protein or target readouts, doses or programme names appear anywhere in the theme. Rule 2 is unchanged: KoshKey and its software are not named on Research or Home.
+- Three figures added under `assets/`. `aso-silencing.svg` and `aso-upregulation.svg` are the generic mechanism schematics from the REDRESS 2026 poster, reused with the owner's approval and cropped to exclude all captions, reference markers and data. `aso-splicing.svg` was drawn for this site: the poster's splicing panel follows the Defeat Duchenne Canada exon map and was not reused. Figures use the new `.theme-figure` style in `styles.css`.
 
 - Added the profile page `tanay-bhatt.html` from Tanay's CV, omitting phone, personal email, referees, business and sponsor details. Added "Tanay Bhatt" to the navigation on every page and a "Full profile →" link on his People card.
 - Added the BIS convenership (since November 2026) to the People card, the About affiliations and Research Theme 05.

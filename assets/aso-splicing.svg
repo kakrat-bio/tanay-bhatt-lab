@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" width="760" height="500" role="img" aria-labelledby="aso-splicing-title aso-splicing-desc">
+<title id="aso-splicing-title">Redirecting splicing with an antisense oligonucleotide</title>
+<desc id="aso-splicing-desc">A pre-messenger RNA with three exons. Without an antisense oligonucleotide, all three exons are retained and the reading frame is disrupted. When an oligonucleotide masks the middle exon, that exon is left out of the mature messenger RNA and exons one and three join in frame.</desc>
+<g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif">
+
+  <!-- Row 1: pre-mRNA -->
+  <text x="0" y="16" font-size="15" font-weight="600" fill="#11243d">Pre-mRNA</text>
+  <line x1="8" y1="58" x2="752" y2="58" stroke="#2f5f80" stroke-width="3"/>
+  <rect x="60" y="42" width="120" height="32" rx="4" fill="#1f5f7d"/>
+  <rect x="320" y="42" width="120" height="32" rx="4" fill="#0f7a63"/>
+  <rect x="580" y="42" width="120" height="32" rx="4" fill="#1f5f7d"/>
+  <text x="120" y="63" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Exon 1</text>
+  <text x="380" y="63" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Exon 2</text>
+  <text x="640" y="63" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Exon 3</text>
+  <text x="250" y="92" font-size="12" fill="#5c6b7a" text-anchor="middle">Intron</text>
+  <text x="510" y="92" font-size="12" fill="#5c6b7a" text-anchor="middle">Intron</text>
+
+  <line x1="0" y1="118" x2="760" y2="118" stroke="#dfe5ea" stroke-width="1"/>
+
+  <!-- Row 2: without ASO -->
+  <text x="0" y="148" font-size="15" font-weight="600" fill="#11243d">Without ASO · mature mRNA</text>
+  <rect x="60" y="180" width="120" height="32" rx="4" fill="#1f5f7d"/>
+  <rect x="185" y="180" width="120" height="32" rx="4" fill="#0f7a63"/>
+  <rect x="310" y="180" width="120" height="32" rx="4" fill="#1f5f7d"/>
+  <text x="120" y="201" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Exon 1</text>
+  <text x="245" y="201" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Exon 2</text>
+  <text x="370" y="201" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Exon 3</text>
+  <text x="455" y="201" font-size="13" font-weight="600" fill="#c0523c">Reading frame disrupted</text>
+  <text x="60" y="238" font-size="12" fill="#5c6b7a">All three exons are retained.</text>
+
+  <line x1="0" y1="264" x2="760" y2="264" stroke="#dfe5ea" stroke-width="1"/>
+
+  <!-- Row 3: with ASO -->
+  <text x="0" y="294" font-size="15" font-weight="600" fill="#11243d">With ASO</text>
+
+  <text x="380" y="326" font-size="13" font-weight="600" fill="#c0523c" text-anchor="middle">ASO</text>
+  <g stroke="#c0523c" stroke-width="3">
+    <line x1="333" y1="334" x2="427" y2="334"/>
+    <line x1="345" y1="334" x2="345" y2="348"/>
+    <line x1="365" y1="334" x2="365" y2="348"/>
+    <line x1="395" y1="334" x2="395" y2="348"/>
+    <line x1="415" y1="334" x2="415" y2="348"/>
+  </g>
+  <line x1="8" y1="364" x2="752" y2="364" stroke="#2f5f80" stroke-width="3"/>
+  <rect x="60" y="348" width="120" height="32" rx="4" fill="#1f5f7d"/>
+  <rect x="320" y="348" width="120" height="32" rx="4" fill="#aebecb"/>
+  <rect x="580" y="348" width="120" height="32" rx="4" fill="#1f5f7d"/>
+  <text x="120" y="369" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Exon 1</text>
+  <text x="380" y="369" font-size="13" font-weight="600" fill="#2b4a62" text-anchor="middle">Exon 2</text>
+  <text x="640" y="369" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Exon 3</text>
+  <text x="380" y="396" font-size="12" fill="#5c6b7a" text-anchor="middle">Exon 2 is masked in the pre-mRNA.</text>
+
+  <rect x="60" y="428" width="120" height="32" rx="4" fill="#1f5f7d"/>
+  <rect x="185" y="428" width="120" height="32" rx="4" fill="#1f5f7d"/>
+  <text x="120" y="449" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Exon 1</text>
+  <text x="245" y="449" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">Exon 3</text>
+  <text x="330" y="449" font-size="13" font-weight="600" fill="#0f7a63">Reading frame restored</text>
+  <text x="60" y="486" font-size="12" fill="#5c6b7a">Mature mRNA: exons 1 and 3 join in frame.</text>
+</g>
+</svg>
