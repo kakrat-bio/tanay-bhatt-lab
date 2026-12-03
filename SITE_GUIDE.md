@@ -2,7 +2,7 @@
 
 **Read this whole file before changing anything in this repository.** It is the single source of truth for what the site says, how it says it, and what is still pending. It is written so that any person or AI assistant can pick up the work without prior context.
 
-Last updated: 30 November 2026 (profile page).
+Last updated: 3 December 2026 (News section on Home).
 
 ---
 
@@ -60,7 +60,7 @@ Last updated: 30 November 2026 (profile page).
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Home: hero, five theme cards, people preview, five selected publications (newest first, including Cell Reports 2019), short "About the group" |
+| `index.html` | Home: hero, five theme cards, people preview, News (newest first), five selected publications (newest first, including Cell Reports 2019), short "About the group" |
 | `research.html` | Five research themes in full prose, each with tags and a "Key papers" line |
 | `research-connections.html` | Owner-approved interactive map connecting research questions, methods and translational directions |
 | `research-connections.css`, `research-connections.js` | Styles and interactions for the research map |
@@ -72,6 +72,7 @@ Last updated: 30 November 2026 (profile page).
 | `script.js` | Mobile menu and footer year only |
 | `functions/_middleware.js` | Cloudflare Pages Function: 301 redirect from `tanaybhattlab.pages.dev` and `www` to `bhattresearch.org`; serves the 404 page for repository-only files (`*.md`, `functions/`) |
 | `404.html` | Page-not-found page (noindex, root-relative paths). Cloudflare Pages serves it with a 404 status for any unknown address |
+| `assets/news/*.webp` | News photos (WebP, about 1100 px wide), brightened and sharpened; no blurring (owner decision, 4 Dec 2026) |
 | `assets/people/*.webp` | Portraits (headshot crops preferred) |
 | `assets/skin-host-defense.webp` | Hero artwork |
 | `assets/og-image.jpg` | 1200×630 social preview image used by every page |
@@ -172,6 +173,11 @@ and the virtual-group paragraph ("Bhatt Research Lab is a virtual research group
 
 ## 6. Change log
 
+**3 December 2026**
+
+- Added a News section to Home (`#news`, between People and Publications). First item: Zidhan Subair's VIROCON 2026 poster (Thiruvananthapuram, 11–13 November 2026) on WHO-traceable secondary reference reagents. Photo brightened and sharpened, unblurred at the owner's request.
+- News items: one `article.news-item` each (photo, month, heading, two short paragraphs, one internal link), newest first. Topic-level text only; no values or results from unpublished work.
+
 **30 November 2026**
 
 - Added the profile page `tanay-bhatt.html` from Tanay's CV, omitting phone, personal email, referees, business and sponsor details. Added "Tanay Bhatt" to the navigation on every page and a "Full profile →" link on his People card.
@@ -264,4 +270,4 @@ Do not implement these until the owner supplies the facts.
 | Logo | Owner-provided SVG logo is installed in `assets/logo-mark.svg` for the header and browser icon | All pages |
 | Sponsored-work check | Owner to confirm agreements allow a general mention of mitochondrial and circadian research (Theme 04) | Research |
 | Manuscripts in preparation | Owner and co-authors to approve listing by topic only (dengue reference reagents; silver nanoparticles against DENV-2) | Publications |
-| News | Optional: dated items such as new members, preprints, talks, NCBS Open Day 2026 | New section on Home |
+| News | Section live since 3 Dec 2026. Further items as supplied (new members, preprints, talks, NCBS Open Day 2026) | Home `#news` |

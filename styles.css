@@ -290,3 +290,14 @@ img{max-width:100%;height:auto}
 .cv-links{margin-top:28px}
 @media(min-width:1101px){.cv-pubs .cv-entry{grid-template-columns:80px minmax(0,1fr)}}
 @media(max-width:1100px){.cv-entry{grid-template-columns:1fr;row-gap:10px;padding:26px 0}.cv-years{padding-top:0}}
+
+/* News (Home) */
+.news-list{display:grid;gap:48px}
+.news-item{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;padding-top:40px;border-top:1px solid var(--line)}
+.news-photo{margin:0}
+.news-photo img{display:block;width:100%;height:auto;border-radius:3px}
+.news-date{font-size:12px;letter-spacing:.14em;font-weight:700;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.news-copy h3{font:500 clamp(26px,2.6vw,34px)/1.15 Georgia,serif;letter-spacing:-.02em;margin:0 0 20px;color:var(--ink)}
+.news-copy p{color:var(--muted);font-size:16px;margin:0 0 16px}
+.news-copy .text-link{margin-top:8px}
+@media(max-width:900px){.news-item{grid-template-columns:1fr;gap:28px}.news-photo{max-width:520px}}
