@@ -2,7 +2,7 @@
 
 **Read this whole file before changing anything in this repository.** It is the single source of truth for what the site says, how it says it, and what is still pending. It is written so that any person or AI assistant can pick up the work without prior context.
 
-Last updated: 3 December 2026 (News section on Home).
+Last updated: 4 December 2026 (dengue reference reagents preprint).
 
 ---
 
@@ -60,7 +60,7 @@ Last updated: 3 December 2026 (News section on Home).
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Home: hero, five theme cards, people preview, News (newest first), five selected publications (newest first, including Cell Reports 2019), short "About the group" |
+| `index.html` | Home: hero, five theme cards, people preview, News (newest first), six selected publications (newest first, including Cell Reports 2019), short "About the group" |
 | `research.html` | Five research themes in full prose, each with tags and a "Key papers" line |
 | `research-connections.html` | Owner-approved interactive map connecting research questions, methods and translational directions |
 | `research-connections.css`, `research-connections.js` | Styles and interactions for the research map |
@@ -120,7 +120,7 @@ Anchors are fixed; the home page cards link to them.
 | 02 | `#host-defense` | Antimicrobial peptides and host defense | Cell Reports 2019; bioRxiv 2026 (preprint); Frontiers in Immunology 2023; bioRxiv 2025 (preprint) |
 | 03 | `#virology` | Virology and host–pathogen interactions | Frontiers in Immunology 2023; bioRxiv 2025 (preprint) |
 | 04 | `#cellular-health` | Cellular health and circadian skin biology | none yet |
-| 05 | `#reference-standards` | Biological reference materials and measurement | none yet (manuscript in preparation) |
+| 05 | `#reference-standards` | Biological reference materials and measurement | medRxiv 2026 (preprint) |
 
 Scientific facts the theme text relies on (verified against the papers):
 
@@ -130,7 +130,7 @@ Scientific facts the theme text relies on (verified against the papers):
 - **2025 bioRxiv (preprint):** 12-hydroxystearic acid induces keratinocytes to secrete antimicrobial peptides that inhibit viral infection.
 - **2026 bioRxiv (preprint):** flavonoid-capped silver nanoparticles derived from a Carica papaya fraction improved cell-culture antiviral selectivity over the unformulated fraction, acted before or during dengue virus adsorption, and reduced viral RNA across all four dengue serotypes.
 - **Dengue context:** more than 14 million cases were reported worldwide in 2024 (International Journal of Infectious Diseases, 2025: https://www.sciencedirect.com/science/article/pii/S120197122500164X).
-- **InDx work:** secondary reference reagents for DENV-1 to DENV-4, traceable to WHO reference reagents, with homogeneity and accelerated-stability studies and a four-laboratory collaborative study. Do not publish assigned values, Ct values or other data from the manuscript.
+- **InDx work:** secondary reference reagents for DENV-1 to DENV-4, traceable to WHO reference reagents, with homogeneity and accelerated-stability studies and a six-laboratory collaborative study (medRxiv preprint, 3 December 2026, doi 10.64898/2026.12.02.26369349). Describe at the level of the abstract; do not quote assigned values or Ct values on the site.
 
 Theme 04 must stay at the level of questions, model systems and methods (primary human keratinocytes, ex vivo human skin, mitochondrial network and mitophagy imaging, oxidative stress and energy measurements, clock-gene time courses with cosinor analysis). Do not add results, compounds, sponsors or study designs.
 
@@ -138,6 +138,7 @@ Theme 04 must stay at the level of questions, model systems and methods (primary
 
 | Year | Title | Journal | DOI | Type |
 | --- | --- | --- | --- | --- |
+| 2026 | Development and Validation of WHO-Traceable Secondary Reference Reagents for NAAT-Based Diagnosis of Dengue Virus Serotypes 1-4 | medRxiv | 10.64898/2026.12.02.26369349 | Preprint |
 | 2026 | Biogenic flavonoid capping converts a cytotoxic Carica papaya fraction into a selective, cross-serotype Dengue entry inhibitor | bioRxiv | 10.64898/2026.09.26.754612 | Preprint |
 | 2025 | 12-Hydroxystearic acid induces epidermal keratinocytes to secrete antimicrobial peptides that are potent inhibitors of viral infection | bioRxiv | 10.1101/2025.07.01.662536 | Preprint |
 | 2023 | Niacinamide enhances cathelicidin mediated SARS-CoV-2 membrane disruption | Frontiers in Immunology 14:1255478 | 10.3389/fimmu.2023.1255478 | Research article |
@@ -172,6 +173,11 @@ and the virtual-group paragraph ("Bhatt Research Lab is a virtual research group
 ---
 
 ## 6. Change log
+
+**4 December 2026**
+
+- Added the medRxiv preprint on WHO-traceable secondary reference reagents for dengue virus serotypes 1–4 to Publications, Home (now six papers), the profile page and Research Theme 05 (Key papers line; collaborative study corrected to six laboratories). Added a News item (no photo) above the VIROCON item.
+- Removed the co-author sentence from the VIROCON news item (owner request).
 
 **3 December 2026**
 
@@ -269,5 +275,5 @@ Do not implement these until the owner supplies the facts.
 | Contact email | Done: `tanay (at) bhattresearch (dot) org` (forwards via Cloudflare Email Routing) in every footer and on Tanay's People card, plus the NCBS address on the card | Footer / People |
 | Logo | Owner-provided SVG logo is installed in `assets/logo-mark.svg` for the header and browser icon | All pages |
 | Sponsored-work check | Owner to confirm agreements allow a general mention of mitochondrial and circadian research (Theme 04) | Research |
-| Manuscripts in preparation | Owner and co-authors to approve listing by topic only (dengue reference reagents; silver nanoparticles against DENV-2) | Publications |
+| Manuscripts in preparation | Owner and co-authors to approve listing by topic only (dengue reference reagents now posted on medRxiv, 3 Dec 2026; silver nanoparticles against DENV-2) | Publications |
 | News | Section live since 3 Dec 2026. Further items as supplied (new members, preprints, talks, NCBS Open Day 2026) | Home `#news` |

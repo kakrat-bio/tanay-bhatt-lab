@@ -301,3 +301,4 @@ img{max-width:100%;height:auto}
 .news-copy p{color:var(--muted);font-size:16px;margin:0 0 16px}
 .news-copy .text-link{margin-top:8px}
 @media(max-width:900px){.news-item{grid-template-columns:1fr;gap:28px}.news-photo{max-width:520px}}
+.news-item:not(:has(.news-photo)){grid-template-columns:minmax(0,1fr)}.news-item:not(:has(.news-photo)) .news-copy{max-width:760px}
