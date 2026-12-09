@@ -2,7 +2,7 @@
 
 **Read this whole file before changing anything in this repository.** It is the single source of truth for what the site says, how it says it, and what is still pending. It is written so that any person or AI assistant can pick up the work without prior context.
 
-Last updated: 4 December 2026 (dengue reference reagents preprint).
+Last updated: 10 December 2026 (Carica papaya paper published in Colloids and Surfaces B).
 
 ---
 
@@ -139,7 +139,7 @@ Theme 04 must stay at the level of questions, model systems and methods (primary
 | Year | Title | Journal | DOI | Type |
 | --- | --- | --- | --- | --- |
 | 2026 | Development and Validation of WHO-Traceable Secondary Reference Reagents for NAAT-Based Diagnosis of Dengue Virus Serotypes 1-4 | medRxiv | 10.64898/2026.12.02.26369349 | Preprint |
-| 2026 | Biogenic flavonoid capping converts a cytotoxic Carica papaya fraction into a selective, cross-serotype Dengue entry inhibitor | bioRxiv | 10.64898/2026.09.26.754612 | Preprint |
+| 2026 | Flavonoid corona formation on silver nanoparticles inverts the selectivity index of a Carica papaya fraction against dengue virus serotypes 1–4 (first author Madan Kumar D; preprint was bioRxiv 10.64898/2026.09.26.754612) | Colloids and Surfaces B: Biointerfaces 271, 116394 | 10.1016/j.colsurfb.2026.116394 | Research article |
 | 2025 | 12-Hydroxystearic acid induces epidermal keratinocytes to secrete antimicrobial peptides that are potent inhibitors of viral infection | bioRxiv | 10.1101/2025.07.01.662536 | Preprint |
 | 2023 | Niacinamide enhances cathelicidin mediated SARS-CoV-2 membrane disruption | Frontiers in Immunology 14:1255478 | 10.3389/fimmu.2023.1255478 | Research article |
 | 2022 | Initiation of wound healing is regulated by the convergence of mechanical and epigenetic cues | PLOS Biology 20(9):e3001777 | 10.1371/journal.pbio.3001777 | Research article |
@@ -173,6 +173,10 @@ and the virtual-group paragraph ("Bhatt Research Lab is a virtual research group
 ---
 
 ## 6. Change log
+
+**10 December 2026**
+
+- The Carica papaya silver nanoparticle preprint (bioRxiv 10.64898/2026.09.26.754612) is now published as "Flavonoid corona formation on silver nanoparticles inverts the selectivity index of a Carica papaya fraction against dengue virus serotypes 1–4", Colloids and Surfaces B: Biointerfaces 271, 116394 (doi 10.1016/j.colsurfb.2026.116394; online December 2026, issue March 2027). Replaced the preprint entry on Publications, Home, the profile page and Theme 03 Key papers. First author Madan Kumar D (collaborating PhD student). News item added.
 
 **4 December 2026**
 
